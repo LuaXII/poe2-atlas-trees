@@ -213,4 +213,7 @@ $('cb').innerHTML=[['The Journey Ahead','1|10% Pack Size','2|25% monster Effecti
 $('all').innerHTML='Sources: '+Object.keys(L).map(lk).join(', ')+'.';
 let lw=0;const ro=new ResizeObserver(()=>{const w=$('view').clientWidth;if(cur&&Math.abs(w-lw)>4){lw=w;draw()}});ro.observe($('view'));
 const hs=()=>location.hash.slice(1);show(S.some(s=>s.id==hs())?hs():'main');lw=$('view').clientWidth;addEventListener('hashchange',()=>{if(S.some(s=>s.id==hs()))show(hs(),1)})}
-</script></body></html>
+</script><style>
+@media(min-width:1800px){.w{max-width:1720px}#tool{max-width:1880px;grid-template-columns:300px minmax(0,1fr) 420px;--h:clamp(700px,calc(100vh - 70px),1000px)}#tbl{max-width:1880px;margin-inline:auto}}
+@media(min-width:2300px){body{font-size:17px}.w{max-width:2160px;padding-inline:3vw}#tool{max-width:2400px;grid-template-columns:340px minmax(0,1fr) 480px;--h:clamp(760px,calc(100vh - 70px),1320px)}#tbl{max-width:2400px}.in{max-width:80ch}}
+</style></body></html>
