@@ -4,7 +4,7 @@ Atlas tree routes for Path of Exile 2, patch 1.0. Pick a farm, set how many poin
 
 ![Screenshot of the main tree](preview.png)
 
-- 24 setups: XP, currency farms, map content and Genesis Tree crafting
+- 26 setups: XP, currency farms, map content and Genesis Tree crafting
 - What to pick on every choice node
 - Where the money comes from on every farm, with live poe.ninja prices
 - Farming tier list, XP plan, Atlas Masters and where points come from
