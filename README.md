@@ -13,6 +13,6 @@ Atlas tree routes for Path of Exile 2, patch 1.0. Pick a farm, set how many poin
 - Tablet trade links and a ready-made stash search for every farm
 - Farming tier list, XP plan, Atlas Masters and where points come from
 
-It is one static page, `index.html`, with no build step. Open it in a browser to run it locally.
+It is one static page, `index.html`, with the game icons in `img/` and no build step. Open it in a browser to run it locally.
 
-Tree layouts and node texts come from the game data for patch 1.0.0.5.2. Guide sources are linked on the page. This is a fan project and is not affiliated with Grinding Gear Games.
+Tree layouts and node texts come from the game data for patch 1.0.0.5.2. Guide sources are linked on the page. Game icons and frames are © Grinding Gear Games. This is a fan project and is not affiliated with Grinding Gear Games.
